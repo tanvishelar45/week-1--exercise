@@ -1,0 +1,36 @@
+{
+  "hospitals": [
+    {
+      "name": "Sassoon General Hospital",
+      "lat": 18.5286,
+      "lng": 73.8743
+    },
+    {
+      "name": "Ruby Hall Clinic",
+      "lat": 18.5362,
+      "lng": 73.8767
+    },
+    {
+      "name": "Jehangir Hospital",
+      "lat": 18.5308,
+      "lng": 73.8772
+    }
+  ],
+  "parks": [
+    {
+      "name": "Saras Baug",
+      "lat": 18.5018,
+      "lng": 73.8564
+    },
+    {
+      "name": "Pune Okayama Friendship Garden",
+      "lat": 18.4925,
+      "lng": 73.8467
+    },
+    {
+      "name": "Empress Garden",
+      "lat": 18.5030,
+      "lng": 73.8876
+    }
+  ]
+}
